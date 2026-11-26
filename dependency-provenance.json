@@ -2383,7 +2383,7 @@
         {
           "requirement": "virtualenv>=20.10.0",
           "selected_name": "virtualenv",
-          "selected_version": "21.14.10"
+          "selected_version": "21.14.13"
         }
       ],
       "active_extras": [],
@@ -3601,8 +3601,8 @@
         }
       ],
       "active_extras": [],
-      "installed_metadata_path": "virtualenv-21.14.10.dist-info/METADATA",
-      "installed_metadata_sha256": "7c4b48b8b8fbdd6c78d456272a17dc2a1c25f3af610e37b1149093404ac341a6",
+      "installed_metadata_path": "virtualenv-21.14.13.dist-info/METADATA",
+      "installed_metadata_sha256": "04bde9388cb7cc849a66229330fa04a83052f86e653ea4a9ee71da387f850a19",
       "licence_classifiers": [
         "License :: OSI Approved :: MIT License"
       ],
@@ -3622,14 +3622,14 @@
       "requires_python": ">=3.9",
       "role": "transitive",
       "source_artifact": {
-        "bytes": 5494519,
-        "filename": "virtualenv-21.14.10-py3-none-any.whl",
+        "bytes": 5557094,
+        "filename": "virtualenv-21.14.13-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "bf4a0f9671731d097e017e41280aa05e1e1adcd536b0e804fceb3179947ad50e",
-        "url": "https://files.pythonhosted.org/packages/1f/83/6fb5c79de3fe1f174c5c7f0f7bb79e3fd7a464b14871f7abfdb66dd10396/virtualenv-21.14.10-py3-none-any.whl"
+        "sha256": "5fbb04138a4861580b78ba9110d529a26bc48fcc93c8ec36bc0202eeed96a788",
+        "url": "https://files.pythonhosted.org/packages/bb/a9/c10d8a44a29fb94a18b43fdf11f38caca53ae7c9406f11a72b1cb8f624f1/virtualenv-21.14.13-py3-none-any.whl"
       },
-      "source_metadata_observation_sha256": "753020d873f55e47f59d7d1583252c8300849e677a3f2027f6d340842545b155",
-      "version": "21.14.10"
+      "source_metadata_observation_sha256": "e85d9f40a47d2ef6fcbd47643cc428eb63480c3759920ea9f6884888ad375930",
+      "version": "21.14.13"
     },
     {
       "active_dependencies": [],
@@ -3746,14 +3746,14 @@
       "native-tool-provenance.json": "28659cdd0e3fa95e27888006c03303bd37541ff38000d1e5120872ec37070d30",
       "pyproject.toml": "67444c6e180864e1ad089e3c911132c9301be20ba51a0378831345be46ee4da4",
       "requirements-dev.in": "2bad4aa62ef3005c04f119f753f094b9ed7f71c1d0520b5e811a3061db184b97",
-      "requirements-dev.txt": "ec8e500d1a60d212412891b43784c73d4102558761f28a89203ebd06cfe13d6c",
+      "requirements-dev.txt": "00df878ce0ea61a082dc7c538fdba13c8b4252964e02cb23ccd7f741483e83c5",
       "requirements-rejection.in": "8261b73543681cbc5679cf88439006b30f9fb2a2f29adbb6e47d353e8a1fc2cb",
       "requirements-rejection.txt": "491e97487e571dc8be5a143280013cec9fb68d31c6c400516aa248bb2f401baf",
       "workflow-provenance.json": "f175f4e7252276362c5639e845a14be4a22fa8929cce8b64cedd4d126a53ba4e"
     },
     "installed_metadata_sha256": {
       "mkdocs-1.6.1.dist-info/METADATA": "fc27725a75617c8fa3a63108f1086ec2149071d6f8edf790a30b586f7700b34e",
-      "virtualenv-21.14.10.dist-info/METADATA": "7c4b48b8b8fbdd6c78d456272a17dc2a1c25f3af610e37b1149093404ac341a6",
+      "virtualenv-21.14.13.dist-info/METADATA": "04bde9388cb7cc849a66229330fa04a83052f86e653ea4a9ee71da387f850a19",
       "mergedeep-1.3.4.dist-info/METADATA": "f271e407fcf051133b1abb4765f4d4bbdb630038177e891ad46d7afd487fb9b9",
       "nodeenv-1.11.0.dist-info/METADATA": "3cf9d0f2b02e832d65709376d339ee45896e512f9cdbd2b8845c0bb73b3e3b2b",
       "python_magic-0.4.27.dist-info/METADATA": "406fd2f090886a38a08a594771230a154b561b853f6634ee38d2438b934d64d3",
