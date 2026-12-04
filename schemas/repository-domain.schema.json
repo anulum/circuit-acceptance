@@ -50,7 +50,7 @@
           "const": "3.13"
         },
         "development_lock_sha256": {
-          "const": "4f61fd715e6c313d1c8793da7abe88667e770722d179af07f6f6b5d19982d100"
+          "const": "6ee78b1c98378b89d3521df6a38ad732fbb771d354b30366585783dfa436a451"
         },
         "supported_range": {
           "const": ">=3.13.16,<3.14"
