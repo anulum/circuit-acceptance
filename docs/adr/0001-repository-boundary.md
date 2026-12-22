@@ -17,6 +17,7 @@ When the repository that runs a synthesis tool, prototype board or model benchma
 ## Decision
 
 **What Circuit Acceptance owns:**
+
 - qualification record;
 - acceptance plan;
 - acceptance report;
@@ -41,6 +42,7 @@ When the repository that runs a synthesis tool, prototype board or model benchma
 **What it cannot qualify:** unimplemented schemas, solvers, hardware or sign-off verdicts.
 
 **Architectural consequences:**
+
 - Circuit Acceptance owns pre-evaluation acceptance plans, qualification records and sign-off reports across prototypes, tapeouts, recipes and model-slot rights;
 - every physical, statistical, yield-interval and proof-mode distinction is enforced before downstream manufacturing or deployment consumes a verdict;
 - external regulatory and functional-safety certification remains strictly with accredited external bodies.

@@ -31,6 +31,7 @@ Circuit Acceptance is part of the **SC Neuromorphic Computing Systems** group (S
 </p>
 
 **What does not exist yet:**
+
 - an acceptance-plan, acceptance-report or qualification-record evaluator;
 - a registered runtime record schema;
 - a signed qualification certificate or completed physical acceptance campaign.
@@ -60,6 +61,7 @@ Circuit Acceptance is part of the **SC Neuromorphic Computing Systems** group (S
 **Capability registration and handoffs:** Registers as the custody-look sign-off evaluator with Circuit Core, connects to Bitstream Evidence CI, Sim-Real Witness, Deploy Pack, Neuro Safety Case and SC-NC Verify, and exports reports to Experiment Ledger.
 
 **Explicit non-claims and operating boundaries:**
+
 - It never self-certifies external regulatory or functional-safety conformity (`CE`, `FCC`, `ISO 26262` or `IEC 61508`): internal time-zero bench measurements, `JESD47` reliability stress and accredited external laboratory certificates remain distinct.
 - It never accepts a pre-layout switching-activity power estimate for tapeout sign-off, nor an FPGA figure as ASIC timing or energy.
 - It never calls a built-stage synthesis or place-and-route figure `measured`, and never makes a population or yield claim from a single board or single device.
@@ -68,6 +70,7 @@ Circuit Acceptance is part of the **SC Neuromorphic Computing Systems** group (S
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -88,6 +91,7 @@ Every future domain artefact will carry the platform's common provenance envelop
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service or released package;
 - a performed simulation, hardware measurement or sign-off verdict.
 
@@ -121,6 +125,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine

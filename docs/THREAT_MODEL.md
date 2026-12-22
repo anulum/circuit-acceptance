@@ -23,12 +23,14 @@ Foundation qualification is in progress.
 ## Future domain inputs
 
 **Supplied data, with no authority.** The following inputs are treated strictly as supplied data:
+
 - requirement imports and budget specifications;
 - simulation, formal, synthesis, layout and wafer-sort outputs;
 - prototype run records and bench captures;
 - model-slot rights lineage and study results.
 
 They grant no authority to:
+
 - retroactively alter an acceptance plan or regenerate a reference trace after hardware runs;
 - certify external regulatory or functional-safety compliance;
 - promote or release higher-class outputs without an approved in-enclave release review;

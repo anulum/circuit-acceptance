@@ -13,6 +13,7 @@ CIRCUIT-ACCEPTANCE — repository foundation
 ## Current foundation
 
 **Being qualified:**
+
 - repository identity and legal texts;
 - architecture and governance;
 - native documentation;
@@ -28,12 +29,14 @@ CIRCUIT-ACCEPTANCE — repository foundation
 4. **Recursive model-slot ancestor-rights and per-release no-model completeness gates** plus Berger intersection-union promotion evaluators.
 
 **Enrolled with every implementation change:**
+
 - strict native typing and linting;
 - native documentation;
 - meaningful statement and branch coverage;
 - affected boundary tests and benchmarks.
 
 **Requires its own evidence and explicit approval:**
+
 - custody-look evaluation releases;
 - downward data-class release sign-offs;
 - recipe and tapeout qualifications;

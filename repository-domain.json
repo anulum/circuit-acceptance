@@ -14,10 +14,10 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "CIRCUIT-ACCEPTANCE",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
-    "development_lock_sha256": "f7fd294306201f5d704b3045179bcc438f127add81c7030603445b622e56c790",
-    "supported_range": ">=3.13.16,<3.14"
+    "development_lock_sha256": "3ec4c29ba9730ac28f2c4a975408b36da15000a255291553507cf6c31f4e2c3c",
+    "supported_range": ">=3.13.18,<3.14"
   },
   "validation_profile": {
     "id": "gotm.enterprise-repository-tier0.local-scaffold",
