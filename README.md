@@ -44,7 +44,7 @@ Circuit Acceptance is part of the **SC Neuromorphic Computing Systems** group (S
 |---|---|
 | Qualification record | Scoped qualification state of a recipe, equipment driver, prototype or tapeout package with explicit validity bounds and expiry conditions |
 | Acceptance plan | Pre-evaluation contract fixing ReqIF/`StrictDoc` requirement digests, chip budgets, ATPG and formal/code coverage floors, hardware security gates, `[D0_min, D0_max]` defect-density yield intervals, pre-bound reference simulation trace digests and complete pre-trial statistical design |
-| Acceptance report | Per-requirement `pass`, `fail`, `unmeasured` or `unsupported` verdicts, deterministic no-model completeness verification, blinded holdout promotion comparisons, recursive slot-rights checks, built-stage tool estimates and serial-numbered physical verdicts |
+| Acceptance report | Per-requirement `pass`, `fail`, `inconclusive`, `unmeasured` or `unsupported` verdicts, deterministic no-model completeness verification, blinded holdout promotion comparisons, recursive slot-rights checks, built-stage tool estimates and serial-numbered physical verdicts |
 
 **Static imports:** Circuit Core, Circuit Technology and Circuit Flow.
 
