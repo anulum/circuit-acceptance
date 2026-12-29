@@ -22,7 +22,7 @@ REPOSITORY_NAME = "CIRCUIT-ACCEPTANCE"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/circuit-acceptance"
-LOCK_SHA256 = "40aece2e4eba844865103be96040bc19ddc40854b0ff108c9b644b285cdcee78"
+LOCK_SHA256 = "8dddbb1208a8a7b910523ccdf96e21f51365f01c56288c6e4a37ad46bf705642"
 MAX_INPUT_BYTES = 1_048_576
 #: The three record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (
