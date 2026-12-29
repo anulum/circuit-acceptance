@@ -22,7 +22,7 @@ REPOSITORY_NAME = "CIRCUIT-ACCEPTANCE"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/circuit-acceptance"
-LOCK_SHA256 = "371496f7e8ad951652a979a8a06783dc321795a7ec8fa0d8e0c82fda729d531b"
+LOCK_SHA256 = "40aece2e4eba844865103be96040bc19ddc40854b0ff108c9b644b285cdcee78"
 MAX_INPUT_BYTES = 1_048_576
 #: The three record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (
@@ -73,7 +73,7 @@ class Report:
 
         Returns
         -------
-        dict
+        dict[str, object]
             Gate, scope, status and controlled located reasons.
         """
         status = {0: "pass", 2: "refused", 3: "unavailable", 4: "invalid"}[self.exit_code]
@@ -90,7 +90,7 @@ def repository_schema() -> dict[str, object]:
 
     Returns
     -------
-    dict
+    dict[str, object]
         Source-selected identity, empty claims, planned names and toolchain tuple.
 
     Notes
@@ -188,7 +188,7 @@ def validate_repository_metadata(root: Path) -> Report:
 
     Parameters
     ----------
-    root : pathlib.Path
+    root : Path
         Caller-selected repository containing the three fixed input paths.
 
     Returns
@@ -251,9 +251,9 @@ def main(argv: list[str] | None = None, *, output: TextIO | None = None) -> int:
 
     Parameters
     ----------
-    argv : list of str or None, optional
+    argv : list[str] | None
         Explicit command arguments, or the current process arguments.
-    output : text stream or None, optional
+    output : TextIO | None
         Report destination, defaulting to standard output.
 
     Returns
