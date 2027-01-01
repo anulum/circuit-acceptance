@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # Commercial license available
-# © Concepts 1996–2026 Miroslav Šotek. All rights reserved.
-# © Code 2020–2026 Miroslav Šotek. All rights reserved.
+# © Concepts 1996–2027 Miroslav Šotek. All rights reserved.
+# © Code 2020–2027 Miroslav Šotek. All rights reserved.
 # ORCID: 0009-0009-3560-0851
 # Contact: www.anulum.li | protoscience@anulum.li
 # CIRCUIT-ACCEPTANCE — local repository metadata validation
@@ -22,7 +22,7 @@ REPOSITORY_NAME = "CIRCUIT-ACCEPTANCE"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/circuit-acceptance"
-LOCK_SHA256 = "54b77c6ca0600210290a41b74fd84fccc58e11c696bf8eb410b83b0448528d8d"
+LOCK_SHA256 = "7910ce4f34b2106b5e00711040548d9c3ff4341d6e4b33fe8c3c74b8a7572ca1"
 MAX_INPUT_BYTES = 1_048_576
 #: The three record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (
